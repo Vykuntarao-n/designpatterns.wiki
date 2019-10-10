@@ -6,7 +6,15 @@ These are design patterns which were defined by four authors – `Erich Gamma, R
 
 ## Creational Design Patterns: 
 Creational patterns deal with object creation i.e they look at ways to solve design issues arising out of creation of objects.
+
+![Creational Design Pattern](https://github.com/Vykuntarao-n/designpatterns/blob/master/Creational_Design_Patterns.PNG)
+
 ## Structural Design Patterns: 
 Structural patterns ease the design by identifying a simple way to realize relationships between entities.
+
+![Structural Design Patterns](https://github.com/Vykuntarao-n/designpatterns/blob/master/Structural_Design_Patterns.PNG)
+
 ## Behavioral Design Patterns: 
 Behavioral patterns identify common communication patterns between objects and realize these patterns.
+
+![Behavioral Design Patterns](https://github.com/Vykuntarao-n/designpatterns/blob/master/Behavioral_Design_Patterns.PNG)
