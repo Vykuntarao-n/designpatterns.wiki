@@ -12,9 +12,9 @@ Creational patterns deal with object creation i.e they look at ways to solve des
 
 |Pattern Name |Tutorial Link|Pattern Description|
 | --- | --- | --- |
-|Abstract Factory | | |Provides an interface for creating families of related or dependent objects without specifying their concrete classes.|
+|Abstract Factory ||Provides an interface for creating families of related or dependent objects without specifying their concrete classes.|
 |Factory Method|read tutorial|Deals with the problem of creating related objects without specifying the exact class of object that will be created.|
-|Singleton|||This pattern ensures a class has only one instance and provides a global(app-level) point of access to it.|
+|Singleton||This pattern ensures a class has only one instance and provides a global(app-level) point of access to it.|
 |Prototype|read tutorial|Specify the kinds of objects to create using a prototypical instance, and create new objects by copying this prototype.|
 |Builder|read tutorial|Separates the construction of a complex object from its representation, thus enabling the same construction process to create various representations.|
 
